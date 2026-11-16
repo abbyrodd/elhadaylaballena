@@ -365,7 +365,9 @@ template {
     --bg-color-dark-mode: #1e1e1e;
     
     --text-color: #f5f5f5;
+    --text-color-dark: #1e1e1e;
     --font-default: 16;
+    --font-small: 14;
     --font-family-title: "dream-big-regular", sans-serif;
     --font-family-subtitle: "la-parisienne-serif", serif;
     --font-family: "roboto", sans-serif;
@@ -514,8 +516,8 @@ a:focus {
 }
 
 p {
-    margin: 0 0 1em;
-    line-height: 1.25;;
+    margin: 0 0 calc(24 / var(--font-default) * 1rem);
+    line-height: 1.25;
 }
 
 ul,
@@ -526,6 +528,14 @@ dl {
 
     > li {
         list-style: none;
+    }
+}
+
+ul.c-bullets-list {
+    > li {
+        list-style: disc;
+        margin-bottom: calc(8 / var(--font-default) * 1rem);
+        margin-left: calc(24 / var(--font-default) * 1rem);
     }
 }
 /* Fondo de estrellas estrellas */
@@ -642,16 +652,12 @@ dl {
     font-weight: 400;
     font-style: normal;
     line-height: 1;
-    margin: 0 0 .75em;
-}
+    margin: calc(48 / var(--font-default) * 1rem) 0 calc(24 / var(--font-default) * 1rem);
 
-/* 768px */
-@media only screen and (min-width: 48em) {
-    .h2 {
-        font-size: calc(32 / var(--font-default) * 1rem);
+    .c-breadcrumbs + & {
+        margin-top: 0;
     }
 }
-
 
 
 .h3 {
@@ -660,14 +666,7 @@ dl {
     font-weight: 400;
     font-style: normal;
     line-height: 1;
-    margin: 0 0 .75em;
-}
-
-/* 768px */
-@media only screen and (min-width: 48em) {
-    .h3 {
-        font-size: calc(24 / var(--font-default) * 1rem);
-    }
+    margin: calc(40 / var(--font-default) * 1rem) 0 calc(16 / var(--font-default) * 1rem);
 }
 /* Utilities */
 .u-display-block {
@@ -821,8 +820,12 @@ dl {
     background-image: url(/img/soaps.jpg);
 }
 
-.c-list-products__link--beauty::before {
+.c-list-products__link--postcards::before {
     background-image: url(/img/beauty.jpg);
+}
+
+.c-list-products__link--books::before {
+    background-image: url(/img/books.jpg);
 }
 
 .c-list-products__link--play::before {
@@ -886,3 +889,42 @@ dl {
     }
 }
 
+blockquote {
+    border-left: calc(5 / var(--font-default) * 1rem) solid var(--text-color);
+    margin: 0 auto;
+    padding: calc(16 / var(--font-default) * 1rem);
+}
+
+blockquote:not(:first-of-type) {
+  margin-top: calc(16 / var(--font-default) * 1rem);
+}
+
+blockquote footer {
+    font-style: italic;
+    font-size: var(--font-small);
+    margin-top: calc(8 / var(--font-default) * 1rem);
+    padding: 0;
+    text-align: left;
+}
+
+blockquote footer:before {
+  content: '— ';
+}
+
+blockquote:nth-of-type(even) {
+  text-align: right;
+  border-left: none;
+  border-right: calc(5 / var(--font-default) * 1rem) solid var(--text-color);
+}
+
+blockquote:nth-of-type(even) footer {
+  text-align: right;
+}
+
+blockquote:nth-of-type(even) footer:before {
+  content: '';
+}
+
+blockquote:nth-of-type(even) footer:after {
+  content: ' —';
+}
