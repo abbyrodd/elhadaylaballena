@@ -37,16 +37,12 @@
     font-weight: 400;
     font-style: normal;
     line-height: 1;
-    margin: 0 0 .75em;
-}
+    margin: calc(48 / var(--font-default) * 1rem) 0 calc(24 / var(--font-default) * 1rem);
 
-/* 768px */
-@media only screen and (min-width: 48em) {
-    .h2 {
-        font-size: calc(32 / var(--font-default) * 1rem);
+    .c-breadcrumbs + & {
+        margin-top: 0;
     }
 }
-
 
 
 .h3 {
@@ -55,12 +51,5 @@
     font-weight: 400;
     font-style: normal;
     line-height: 1;
-    margin: 0 0 .75em;
-}
-
-/* 768px */
-@media only screen and (min-width: 48em) {
-    .h3 {
-        font-size: calc(24 / var(--font-default) * 1rem);
-    }
+    margin: calc(40 / var(--font-default) * 1rem) 0 calc(16 / var(--font-default) * 1rem);
 }

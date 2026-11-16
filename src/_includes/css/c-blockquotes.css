@@ -1,0 +1,39 @@
+blockquote {
+    border-left: calc(5 / var(--font-default) * 1rem) solid var(--text-color);
+    margin: 0 auto;
+    padding: calc(16 / var(--font-default) * 1rem);
+}
+
+blockquote:not(:first-of-type) {
+  margin-top: calc(16 / var(--font-default) * 1rem);
+}
+
+blockquote footer {
+    font-style: italic;
+    font-size: var(--font-small);
+    margin-top: calc(8 / var(--font-default) * 1rem);
+    padding: 0;
+    text-align: left;
+}
+
+blockquote footer:before {
+  content: '— ';
+}
+
+blockquote:nth-of-type(even) {
+  text-align: right;
+  border-left: none;
+  border-right: calc(5 / var(--font-default) * 1rem) solid var(--text-color);
+}
+
+blockquote:nth-of-type(even) footer {
+  text-align: right;
+}
+
+blockquote:nth-of-type(even) footer:before {
+  content: '';
+}
+
+blockquote:nth-of-type(even) footer:after {
+  content: ' —';
+}

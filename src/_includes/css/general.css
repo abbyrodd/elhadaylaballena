@@ -79,8 +79,12 @@
     background-image: url(/img/soaps.jpg);
 }
 
-.c-list-products__link--beauty::before {
+.c-list-products__link--postcards::before {
     background-image: url(/img/beauty.jpg);
+}
+
+.c-list-products__link--books::before {
+    background-image: url(/img/books.jpg);
 }
 
 .c-list-products__link--play::before {

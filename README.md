@@ -19,6 +19,8 @@ Arranca generador de estáticos y servidor
 ```
 npm run start
 ```
+npm run build
+```
 
 #### Construído con
 * HTML 

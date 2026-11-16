@@ -37,8 +37,8 @@ a:focus {
 }
 
 p {
-    margin: 0 0 1em;
-    line-height: 1.25;;
+    margin: 0 0 calc(24 / var(--font-default) * 1rem);
+    line-height: 1.25;
 }
 
 ul,
@@ -49,5 +49,13 @@ dl {
 
     > li {
         list-style: none;
+    }
+}
+
+ul.c-bullets-list {
+    > li {
+        list-style: disc;
+        margin-bottom: calc(8 / var(--font-default) * 1rem);
+        margin-left: calc(24 / var(--font-default) * 1rem);
     }
 }

@@ -13,7 +13,8 @@
     "@11ty/eleventy": "^3.1.5"
   },
   "scripts": {
-    "start": "eleventy --serve",
-    "clean": "node -e \"fs.rmSync('docs/css/main.njk', {force: true})\""
+    "clean": "node -e \"require('fs').rmSync('docs', { recursive: true, force: true });\"",
+    "start": "npm run clean && eleventy --serve",
+    "build": "npm run clean && eleventy"
   }
 }
